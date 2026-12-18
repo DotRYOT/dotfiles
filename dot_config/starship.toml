@@ -1,0 +1,50 @@
+# Global settings must be at the very top!
+add_newline = true
+right_format = """$time"""
+
+# --- Time Settings ---
+[time]
+disabled = false
+format = '🕒[\[ $time \]](fg:bright-white)'
+time_format = "%T"
+
+# --- Prompt Settings ---
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[✗](bold red)"
+
+# --- Directory Settings ---
+[directory]
+read_only = " 󰌾"
+truncation_length = 3
+truncation_symbol = "…/"
+
+# --- Git Settings ---
+[git_branch]
+symbol = " "
+
+[git_status]
+ahead = "⇡${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+behind = "⇣${count}"
+
+# --- OS Settings ---
+[os]
+disabled = false
+
+[os.symbols]
+Arch = " "
+CachyOS = " "
+
+# --- Language Settings ---
+[nodejs]
+symbol = " "
+
+[python]
+symbol = " "
+
+[rust]
+symbol = " "
+
+[cmd_duration]
+disabled = true
