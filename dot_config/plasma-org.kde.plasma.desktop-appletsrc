@@ -239,4 +239,4 @@ SlidePaths=/usr/share/wallpapers/
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=desktop:/Queue Simulator.desktop,0,48e7a0dd-4c5d-40ae-89bb-10b2975c5c9e,desktop:/SOS OPS!.desktop,0,48e7a0dd-4c5d-40ae-89bb-10b2975c5c9e,desktop:/Brainrot Online.desktop,0,48e7a0dd-4c5d-40ae-89bb-10b2975c5c9e,desktop:/67.desktop,0,48e7a0dd-4c5d-40ae-89bb-10b2975c5c9e
+screenMapping=desktop:/SOS OPS!.desktop,0,48e7a0dd-4c5d-40ae-89bb-10b2975c5c9e
