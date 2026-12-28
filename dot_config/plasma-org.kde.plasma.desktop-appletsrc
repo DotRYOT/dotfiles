@@ -21,7 +21,7 @@ DialogHeight=740
 DialogWidth=1366
 
 [Containments][156][Wallpaper][org.kde.image][General]
-Image=/home/mstrcomp/Pictures/Screenshots/Screenshot_20261113_012417.png
+Image=file:///home/mstrcomp/Pictures/Backgrounds/Gemini_Generated_Image_e9cf3a9b482d4971.jpeg
 SlidePaths=/usr/share/wallpapers/
 
 [Containments][157]
@@ -40,7 +40,7 @@ DialogHeight=692
 DialogWidth=1280
 
 [Containments][157][Wallpaper][org.kde.image][General]
-Image=/home/mstrcomp/Pictures/Screenshots/Screenshot_20261113_012417.png
+Image=file:///home/mstrcomp/Pictures/Backgrounds/Gemini_Generated_Image_e9cf3a9b482d4971.jpeg
 SlidePaths=/usr/share/wallpapers/
 
 [Containments][158]
@@ -234,7 +234,7 @@ DialogWidth=1328
 
 [Containments][186][Wallpaper][org.kde.image][General]
 FillMode=6
-Image=/home/mstrcomp/Pictures/Screenshots/Screenshot_20261113_012417.png
+Image=file:///home/mstrcomp/Pictures/Backgrounds/Gemini_Generated_Image_e9cf3a9b482d4971.jpeg
 SlidePaths=/usr/share/wallpapers/
 
 [ScreenMapping]
