@@ -133,7 +133,7 @@ Sort directories first=false
 Sort hidden files last=false
 Sort reversed=false
 Speedbar Width=140
-View Style=Simple
+View Style=DetailTree
 
 [PreviewSettings]
 EnableRemoteFolderThumbnail=false
